@@ -233,7 +233,7 @@ fn gen_nasin_nanpa(variation: NasinNanpaVariation) -> std::io::Result<()> {
         "",
         "Tok",
         "8f80ff",
-        EncPos::Pos(0xF19E0),
+        EncPos::Pos(0xFF000),
         1000,
     );
 
@@ -611,6 +611,6 @@ EndSplineFont"#
 fn main() -> std::io::Result<()> {
     println!("");
     gen_nasin_nanpa(NasinNanpaVariation::Main)?;
-    // gen_nasin_nanpa(NasinNanpaVariation::Ucsur)?;
+    gen_nasin_nanpa(NasinNanpaVariation::Ucsur)?;
     Ok(())
 }

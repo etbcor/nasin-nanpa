@@ -2,8 +2,7 @@ use crate::GlyphDescriptor;
 
 //MARK: BASE
 pub const BASE_CORE: [GlyphDescriptor; 137] = [
-    GlyphDescriptor::new(
-        "a",
+    GlyphDescriptor::new("a",
         r#"
 500 50 m 0
  555 50 600 95 600 150 c 0
@@ -28,8 +27,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  450 828 472 850 500 850 c 0
  528 850 550 828 550 800 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "akesi",
+    GlyphDescriptor::new("akesi",
         r#"
 675 690 m 0
  634 690 600 724 600 765 c 0
@@ -86,8 +84,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  250 806 284 840 325 840 c 0
  366 840 400 806 400 765 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ala",
+    GlyphDescriptor::new("ala",
         r#"
 100 750 m 0
  100 776 124 800 150 800 c 0
@@ -111,8 +108,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  115 715 l 2
  105 725 100 738 100 750 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "alasa",
+    GlyphDescriptor::new("alasa",
         r#"
 300 350 m 1
  300 103 l 1
@@ -148,8 +144,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  779 350 l 1
  642 350 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "ale",
+    GlyphDescriptor::new("ale",
         r#"
 563 400 m 1
  599 354 629 318 657 292 c 0
@@ -183,8 +178,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  367 178 317 150 254 150 c 0
  125 150 50 267 50 400 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "anpa",
+    GlyphDescriptor::new("anpa",
         r#"
 575 175 m 0
  575 134 541 100 500 100 c 0
@@ -205,8 +199,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  100 650 l 2
  100 678 122 700 150 700 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ante",
+    GlyphDescriptor::new("ante",
         r#"
 150 0 m 0
  124 0 100 22 100 50 c 0
@@ -235,8 +228,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  820 790 l 2
  829 797 840 800 850 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "anu",
+    GlyphDescriptor::new("anu",
         r#"
 150 750 m 0
  150 777 173 800 200 800 c 0
@@ -254,8 +246,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  164 715 l 2
  155 725 150 737 150 750 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "awen",
+    GlyphDescriptor::new("awen",
         r#"
 547 767 m 2
  785 100 l 1
@@ -275,8 +266,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  460 787 479 800 500 800 c 0
  521 800 540 787 547 767 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "e",
+    GlyphDescriptor::new("e",
         r#"
 450 800 m 0
  450 826 474 850 500 850 c 0
@@ -305,8 +295,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  65 765 l 2
  55 775 50 788 50 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "en",
+    GlyphDescriptor::new("en",
         r#"
 550 750 m 2
  550 450 l 1
@@ -326,8 +315,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  450 778 472 800 500 800 c 0
  528 800 550 778 550 750 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "esun",
+    GlyphDescriptor::new("esun",
         r#"
 600 542 m 1
  625 540 651 539 678 539 c 0
@@ -392,8 +380,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  54 780 l 2
  51 786 50 793 50 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ijo",
+    GlyphDescriptor::new("ijo",
         r#"
 500 -50 m 0
  251 -50 50 151 50 400 c 0
@@ -406,8 +393,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  307 750 150 593 150 400 c 0
  150 207 307 50 500 50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ike",
+    GlyphDescriptor::new("ike",
         r#"
 900 275 m 0
  900 250 881 225 850 225 c 0
@@ -421,8 +407,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  689 575 851 455 898 288 c 0
  899 284 900 279 900 275 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ilo",
+    GlyphDescriptor::new("ilo",
         r#"
 450 700 m 1
  200 700 l 1
@@ -449,8 +434,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  122 350 100 372 100 400 c 2
  100 750 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "insa",
+    GlyphDescriptor::new("insa",
         r#"
 200 600 m 0
  228 600 250 578 250 550 c 2
@@ -471,8 +455,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  425 516 459 550 500 550 c 0
  541 550 575 516 575 475 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jaki",
+    GlyphDescriptor::new("jaki",
         r#"
 495 126 m 1
  446 144 386 186 347 218 c 1
@@ -544,8 +527,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  284 787 311 804 344 823 c 0
  352 828 360 830 369 830 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jan",
+    GlyphDescriptor::new("jan",
         r#"
 200 450 m 0
  200 284 334 150 500 150 c 0
@@ -570,8 +552,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  134 -38 l 2
  124 -46 113 -50 101 -50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jelo",
+    GlyphDescriptor::new("jelo",
         r#"
 644 30 m 1
  500 265 l 1
@@ -609,8 +590,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  783 -49 759 -70 734 -70 c 2
  266 -70 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "jo",
+    GlyphDescriptor::new("jo",
         r#"
 600 650 m 0
  600 705 555 750 500 750 c 0
@@ -635,8 +615,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  300 760 390 850 500 850 c 0
  610 850 700 760 700 650 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kala",
+    GlyphDescriptor::new("kala",
         r#"
 616 575 m 1
  509 571 406 494 320 400 c 1
@@ -679,8 +658,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  61 590 61 596 56 601 c 0
  52 608 50 616 50 624 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kalama",
+    GlyphDescriptor::new("kalama",
         r#"
 500 797 m 0
  528 797 550 775 550 747 c 2
@@ -718,8 +696,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  850 158 693 1 500 1 c 0
  307 1 150 158 150 351 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kama",
+    GlyphDescriptor::new("kama",
         r#"
 50 138 m 0
  50 165 74 188 100 188 c 0
@@ -745,8 +722,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  239 0 150 31 68 99 c 0
  56 109 50 124 50 138 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kasi",
+    GlyphDescriptor::new("kasi",
         r#"
 545 525 m 0
  553 520 582 516 601 516 c 0
@@ -798,8 +774,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  326 359 280 369 231 385 c 0
  133 416 50 491 50 614 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "ken",
+    GlyphDescriptor::new("ken",
         r#"
 800 7 m 2
  800 0 l 2
@@ -831,8 +806,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  765 170 782 115 791 73 c 0
  796 45 800 30 800 7 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "kepeken",
+    GlyphDescriptor::new("kepeken",
         r#"
 450 750 m 1
  270 750 l 1
@@ -873,8 +847,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  116 142 l 2
  110 151 107 160 107 170 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kili",
+    GlyphDescriptor::new("kili",
         r#"
 420 540 m 0
  390 579 334 609 259 610 c 0
@@ -904,8 +877,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  413 761 411 763 410 765 c 0
  400 775 395 788 395 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kiwen",
+    GlyphDescriptor::new("kiwen",
         r#"
 839 532 m 1
  720 710 l 1
@@ -928,8 +900,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  540 -30 l 2
  531 -43 516 -50 500 -50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ko",
+    GlyphDescriptor::new("ko",
         r#"
 673 566 m 0
  648 566 623 587 623 617 c 0
@@ -976,8 +947,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  136 210 141 238 151 264 c 1
  88 305 50 376 50 451 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kon",
+    GlyphDescriptor::new("kon",
         r#"
 376 851 m 0
  400 851 427 830 427 800 c 0
@@ -1028,8 +998,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  683 827 726 840 764 849 c 0
  768 850 772 851 776 851 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kule",
+    GlyphDescriptor::new("kule",
         r#"
 312 300 m 1
  197 100 l 1
@@ -1061,8 +1030,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  940 21 916 0 890 0 c 2
  110 0 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "kulupu",
+    GlyphDescriptor::new("kulupu",
         r#"
 262 -6 m 0
  152 -6 62 84 62 194 c 0
@@ -1095,8 +1063,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  445 706 400 661 400 606 c 0
  400 551 445 506 500 506 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kute",
+    GlyphDescriptor::new("kute",
         r#"
 183 520 m 0
  183 524 183 532 186 535 c 0
@@ -1135,8 +1102,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  397 390 439 452 467 541 c 0
  474 562 495 576 516 576 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "la",
+    GlyphDescriptor::new("la",
         r#"
 400 -50 m 0
  375 -50 350 -30 350 0 c 0
@@ -1150,8 +1116,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  650 197 564 12 419 -46 c 0
  413 -48 406 -50 400 -50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "lape",
+    GlyphDescriptor::new("lape",
         r#"
 750 500 m 0
  695 500 650 455 650 400 c 0
@@ -1168,8 +1133,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  950 290 860 200 750 200 c 0
  657 200 578 264 556 350 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "laso",
+    GlyphDescriptor::new("laso",
         r#"
 356 59 m 1
  644 59 l 1
@@ -1226,8 +1190,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  166 780 l 2
  166 808 187 830 215 830 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "lawa",
+    GlyphDescriptor::new("lawa",
         r#"
 164 500 m 1
  155 469 150 436 150 400 c 0
@@ -1250,8 +1213,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  950 522 928 500 900 500 c 2
  739 500 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "len",
+    GlyphDescriptor::new("len",
         r#"
 750 250 m 1
  750 700 l 1
@@ -1277,8 +1239,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  150 750 l 2
  150 778 172 800 200 800 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "lete",
+    GlyphDescriptor::new("lete",
         r#"
 701 797 m 0
  730 797 750 771 750 746 c 0
@@ -1310,8 +1271,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  657 771 l 2
  666 787 684 797 701 797 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "li",
+    GlyphDescriptor::new("li",
         r#"
 200 800 m 0
  200 827 224 850 250 850 c 0
@@ -1327,8 +1287,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  218 762 l 2
  206 772 200 786 200 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "lili",
+    GlyphDescriptor::new("lili",
         r#"
 650 550 m 0
  678 550 700 526 700 500 c 0
@@ -1344,8 +1303,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  610 530 l 2
  620 543 635 550 650 550 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "linja",
+    GlyphDescriptor::new("linja",
         r#"
 950 287 m 0
  950 262 931 237 900 237 c 0
@@ -1367,8 +1325,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  895 535 916 429 948 300 c 0
  949 296 950 291 950 287 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "lipu",
+    GlyphDescriptor::new("lipu",
         r#"
 250 700 m 1
  250 100 l 1
@@ -1385,8 +1342,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  172 0 150 22 150 50 c 2
  150 750 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "loje",
+    GlyphDescriptor::new("loje",
         r#"
 356 60 m 1
  644 60 l 1
@@ -1413,8 +1369,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  820 608 677 465 500 465 c 0
  323 465 180 608 180 785 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "lon",
+    GlyphDescriptor::new("lon",
         r#"
 575 475 m 0
  575 434 541 400 500 400 c 0
@@ -1429,8 +1384,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  100 150 l 2
  72 150 50 172 50 200 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "luka",
+    GlyphDescriptor::new("luka",
         r#"
 50 350 m 0
  50 375 71 400 100 400 c 0
@@ -1455,8 +1409,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  57 325 l 2
  52 333 50 341 50 350 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "lukin",
+    GlyphDescriptor::new("lukin",
         r#"
 500 225 m 0
  631 225 770 296 831 400 c 1
@@ -1478,8 +1431,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  400 455 445 500 500 500 c 0
  555 500 600 455 600 400 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "lupa",
+    GlyphDescriptor::new("lupa",
         r#"
 500 100 m 0
  631 100 750 227 750 400 c 2
@@ -1495,8 +1447,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  250 400 l 2
  250 227 369 100 500 100 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ma",
+    GlyphDescriptor::new("ma",
         r#"
 450 746 m 1
  297 724 176 603 154 450 c 1
@@ -1520,8 +1471,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  749 850 950 649 950 400 c 0
  950 151 749 -50 500 -50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "mama",
+    GlyphDescriptor::new("mama",
         r#"
 500 200 m 0
  459 200 425 166 425 125 c 0
@@ -1543,8 +1493,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  709 850 900 715 900 525 c 0
  900 381 789 268 645 222 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "mani",
+    GlyphDescriptor::new("mani",
         r#"
 800 350 m 0
  800 516 666 650 500 650 c 0
@@ -1575,8 +1524,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  86 695 65 737 52 787 c 0
  51 791 50 796 50 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "meli",
+    GlyphDescriptor::new("meli",
         r#"
 200 400 m 0
  200 566 334 700 500 700 c 0
@@ -1602,8 +1550,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  850 400 l 2
  850 593 693 750 500 750 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "mi",
+    GlyphDescriptor::new("mi",
         r#"
 600 600 m 0
  600 655 555 700 500 700 c 0
@@ -1630,8 +1577,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  498 64 l 2
  499 59 500 55 500 50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "mije",
+    GlyphDescriptor::new("mije",
         r#"
 250 475 m 0
  250 337 362 225 500 225 c 0
@@ -1657,8 +1603,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  693 825 850 668 850 475 c 0
  850 377 810 289 745 225 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "moku",
+    GlyphDescriptor::new("moku",
         r#"
 346 750 m 1
  365 630 452 550 542 550 c 0
@@ -1688,8 +1633,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  168 142 l 2
  162 151 159 160 159 170 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "moli",
+    GlyphDescriptor::new("moli",
         r#"
 850 400 m 0
  850 593 693 750 500 750 c 0
@@ -1744,8 +1688,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  240 440 l 2
  230 450 225 463 225 475 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "monsi",
+    GlyphDescriptor::new("monsi",
         r#"
 275 475 m 0
  316 475 350 441 350 400 c 0
@@ -1766,8 +1709,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  750 100 l 2
  778 100 800 78 800 50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "mu",
+    GlyphDescriptor::new("mu",
         r#"
 854 679 m 0
  854 720 820 754 779 754 c 0
@@ -1803,8 +1745,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  541 275 575 241 575 200 c 0
  575 159 541 125 500 125 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "mun",
+    GlyphDescriptor::new("mun",
         r#"
 174 785 m 0
  241 826 320 850 404 850 c 0
@@ -1827,8 +1768,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  377 750 351 747 325 741 c 1
  427 677 500 574 500 400 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "musi",
+    GlyphDescriptor::new("musi",
         r#"
 750 575 m 0
  791 575 825 609 825 650 c 0
@@ -1862,8 +1802,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  347 825 425 747 425 650 c 0
  425 571 372 504 300 482 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "mute",
+    GlyphDescriptor::new("mute",
         r#"
 750 -50 m 0
  722 -50 700 -28 700 0 c 2
@@ -1887,8 +1826,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  550 10 l 2
  550 -18 528 -40 500 -40 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "nanpa",
+    GlyphDescriptor::new("nanpa",
         r#"
 400 500 m 1
  400 300 l 1
@@ -1933,8 +1871,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  400 -28 378 -50 350 -50 c 0
  322 -50 300 -28 300 0 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "nasa",
+    GlyphDescriptor::new("nasa",
         r#"
 925 632 m 0
  925 606 904 582 875 582 c 0
@@ -1994,8 +1931,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  844 748 876 717 916 661 c 0
  922 652 925 642 925 632 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "nasin",
+    GlyphDescriptor::new("nasin",
         r#"
 250 250 m 0
  224 250 200 274 200 300 c 0
@@ -2017,8 +1953,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  285 265 l 2
  275 255 262 250 250 250 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "nena",
+    GlyphDescriptor::new("nena",
         r#"
 500 700 m 0
  369 700 250 573 250 400 c 2
@@ -2034,8 +1969,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  750 400 l 2
  750 573 631 700 500 700 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ni",
+    GlyphDescriptor::new("ni",
         r#"
 200 250 m 0
  200 276 224 300 250 300 c 0
@@ -2055,8 +1989,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  215 215 l 2
  205 225 200 238 200 250 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "nimi",
+    GlyphDescriptor::new("nimi",
         r#"
 150 361 m 2
  150 300 200 250 261 250 c 2
@@ -2077,8 +2010,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  950 244 856 150 739 150 c 2
  261 150 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "noka",
+    GlyphDescriptor::new("noka",
         r#"
 415 786 m 2
  415 791 l 2
@@ -2123,8 +2055,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  411 633 414 701 414 771 c 0
  414 778 415 782 415 786 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "o",
+    GlyphDescriptor::new("o",
         r#"
 500 850 m 0
  528 850 550 828 550 800 c 2
@@ -2144,8 +2075,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  445 250 400 205 400 150 c 0
  400 95 445 50 500 50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "olin",
+    GlyphDescriptor::new("olin",
         r#"
 400 300 m 0
  372 300 350 278 350 250 c 0
@@ -2204,8 +2134,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  535 414 534 413 531 411 c 2
  530 410 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "ona",
+    GlyphDescriptor::new("ona",
         r#"
 724 500 m 0
  669 500 624 455 624 400 c 0
@@ -2226,8 +2155,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  269 335 160 410 85 503 c 0
  78 512 74 524 74 535 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "open",
+    GlyphDescriptor::new("open",
         r#"
 250 250 m 1
  250 100 l 1
@@ -2248,8 +2176,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  150 778 172 800 200 800 c 0
  228 800 250 778 250 750 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "pakala",
+    GlyphDescriptor::new("pakala",
         r#"
 630 450 m 2
  655 450 680 430 680 400 c 0
@@ -2279,8 +2206,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  150 750 l 2
  150 778 172 800 200 800 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "pali",
+    GlyphDescriptor::new("pali",
         r#"
 502 450 m 0
  585 450 652 517 652 600 c 0
@@ -2309,8 +2235,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  124 142 l 2
  118 151 115 160 115 170 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "palisa",
+    GlyphDescriptor::new("palisa",
         r#"
 501 750 m 0
  422 750 402 598 402 511 c 0
@@ -2331,8 +2256,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  302 511 l 2
  302 574 310 653 335 719 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "pan",
+    GlyphDescriptor::new("pan",
         r#"
 200 250 m 0
  200 276 224 300 250 300 c 0
@@ -2374,8 +2298,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  215 765 l 2
  205 775 200 788 200 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "pana",
+    GlyphDescriptor::new("pana",
         r#"
 741 764 m 0
  771 764 791 738 791 712 c 0
@@ -2424,8 +2347,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  108 188 l 2
  103 196 100 205 100 214 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "pi",
+    GlyphDescriptor::new("pi",
         r#"
 150 800 m 0
  178 800 200 778 200 750 c 2
@@ -2438,8 +2360,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  100 750 l 2
  100 778 122 800 150 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "pilin",
+    GlyphDescriptor::new("pilin",
         r#"
 300 700 m 0
  217 700 150 633 150 550 c 0
@@ -2472,8 +2393,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  50 688 162 800 300 800 c 0
  390 800 455 751 500 701 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "pimeja",
+    GlyphDescriptor::new("pimeja",
         r#"
 562 517 m 1
  500 625 l 1
@@ -2505,8 +2425,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  940 21 916 0 890 0 c 2
  110 0 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "pini",
+    GlyphDescriptor::new("pini",
         r#"
 550 700 m 1
  550 100 l 1
@@ -2526,8 +2445,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  750 722 728 700 700 700 c 2
  550 700 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "pipi",
+    GlyphDescriptor::new("pipi",
         r#"
 750 775 m 0
  750 734 716 700 675 700 c 0
@@ -2577,8 +2495,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  366 850 400 816 400 775 c 0
  400 734 366 700 325 700 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "poka",
+    GlyphDescriptor::new("poka",
         r#"
 100 600 m 0
  128 600 150 578 150 550 c 2
@@ -2599,8 +2516,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  800 441 834 475 875 475 c 0
  916 475 950 441 950 400 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "poki",
+    GlyphDescriptor::new("poki",
         r#"
 200 750 m 0
  228 750 250 728 250 700 c 2
@@ -2616,8 +2532,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  150 700 l 2
  150 728 172 750 200 750 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "pona",
+    GlyphDescriptor::new("pona",
         r#"
 100 525 m 0
  100 550 119 575 150 575 c 0
@@ -2631,8 +2546,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  311 225 149 345 102 512 c 0
  101 516 100 521 100 525 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "pu",
+    GlyphDescriptor::new("pu",
         r#"
 250 700 m 1
  250 100 l 1
@@ -2699,8 +2613,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  558 236 527 225 500 225 c 0
  473 225 442 236 419 265 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "sama",
+    GlyphDescriptor::new("sama",
         r#"
 890 220 m 0
  890 192 868 170 840 170 c 2
@@ -2717,8 +2630,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  840 630 l 2
  868 630 890 608 890 580 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "seli",
+    GlyphDescriptor::new("seli",
         r#"
 100 731 m 0
  100 755 121 781 150 781 c 0
@@ -2751,8 +2663,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  425 66 459 100 500 100 c 0
  541 100 575 66 575 25 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "selo",
+    GlyphDescriptor::new("selo",
         r#"
 200 200 m 2
  200 172 178 150 150 150 c 0
@@ -2778,8 +2689,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  200 550 l 1
  200 200 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "seme",
+    GlyphDescriptor::new("seme",
         r#"
 425 25 m 4
  425 66 459 100 500 100 c 4
@@ -2811,8 +2721,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  247 675 244 664 244 650 c 4
  244 631 259 619 259 600 c 4"#,
     ),
-    GlyphDescriptor::new(
-        "sewi",
+    GlyphDescriptor::new("sewi",
         r#"
 220 62 m 5
  199 20 164 -30 100 -30 c 4
@@ -2862,8 +2771,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  950 10 l 6
  950 -18 928 -40 900 -40 c 4"#,
     ),
-    GlyphDescriptor::new(
-        "sijelo",
+    GlyphDescriptor::new("sijelo",
         r#"
 210 60 m 2
  210 32 188 10 160 10 c 0
@@ -2884,8 +2792,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  210 690 l 1
  210 60 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "sike",
+    GlyphDescriptor::new("sike",
         r#"
 500 150 m 0
  362 150 250 262 250 400 c 0
@@ -2908,8 +2815,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  307 750 150 593 150 400 c 0
  150 207 307 50 500 50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "sin",
+    GlyphDescriptor::new("sin",
         r#"
 50 200 m 0
  50 228 72 250 100 250 c 2
@@ -2933,8 +2839,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  650 150 l 2
  622 150 600 172 600 200 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "sina",
+    GlyphDescriptor::new("sina",
         r#"
 600 200 m 0
  600 255 555 300 500 300 c 0
@@ -2961,8 +2866,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  402 764 l 1
  409 785 429 800 450 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "sinpin",
+    GlyphDescriptor::new("sinpin",
         r#"
 725 475 m 0
  766 475 800 441 800 400 c 0
@@ -2983,8 +2887,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  250 0 l 2
  222 0 200 22 200 50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "sitelen",
+    GlyphDescriptor::new("sitelen",
         r#"
 720 403 m 0
  720 370 693 343 660 343 c 0
@@ -3016,8 +2919,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  172 0 150 22 150 50 c 2
  150 750 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "sona",
+    GlyphDescriptor::new("sona",
         r#"
 340 450 m 1
  340 100 l 1
@@ -3059,8 +2961,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  450 800 l 2
  450 828 472 850 500 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "soweli",
+    GlyphDescriptor::new("soweli",
         r#"
 140 850 m 2
  590 850 l 2
@@ -3108,8 +3009,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  380 200 l 2
  380 228 402 250 430 250 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "suli",
+    GlyphDescriptor::new("suli",
         r#"
 849 850 m 0
  877 850 900 827 900 801 c 0
@@ -3129,8 +3029,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  602 481 690 675 811 831 c 0
  821 844 834 850 849 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "suno",
+    GlyphDescriptor::new("suno",
         r#"
 500 600 m 0
  390 600 300 510 300 400 c 0
@@ -3159,8 +3058,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  225 576 324 675 450 696 c 1
  450 800 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "supa",
+    GlyphDescriptor::new("supa",
         r#"
 100 600 m 2
  900 600 l 2
@@ -3180,8 +3078,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  72 500 50 522 50 550 c 0
  50 578 72 600 100 600 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "suwi",
+    GlyphDescriptor::new("suwi",
         r#"
 580 175 m 0
  580 134 546 100 505 100 c 0
@@ -3215,8 +3112,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  135 465 l 2
  125 455 112 450 100 450 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "tan",
+    GlyphDescriptor::new("tan",
         r#"
 891 150 m 0
  861 150 842 174 842 200 c 0
@@ -3241,8 +3137,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  950 245 947 217 940 189 c 0
  935 166 914 150 891 150 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "taso",
+    GlyphDescriptor::new("taso",
         r#"
 650 850 m 0
  678 850 700 828 700 800 c 2
@@ -3257,8 +3152,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  600 800 l 2
  600 828 622 850 650 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "tawa",
+    GlyphDescriptor::new("tawa",
         r#"
 210 151 m 1
  252 123 303 100 400 100 c 0
@@ -3283,8 +3177,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  397 610 l 1
  210 151 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "telo",
+    GlyphDescriptor::new("telo",
         r#"
 899 726 m 0
  930 726 950 702 950 677 c 0
@@ -3335,8 +3228,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  832 223 841 250 852 290 c 0
  859 312 877 326 899 326 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "tenpo",
+    GlyphDescriptor::new("tenpo",
         r#"
 485 700 m 0
  513 700 535 678 535 650 c 2
@@ -3359,8 +3251,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  307 750 150 593 150 400 c 0
  150 207 307 50 500 50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "toki",
+    GlyphDescriptor::new("toki",
         r#"
 750 783 m 0
  779 783 800 758 800 733 c 0
@@ -3398,8 +3289,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  624 50 725 151 725 275 c 0
  725 399 624 500 500 500 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "tomo",
+    GlyphDescriptor::new("tomo",
         r#"
 200 427 m 1
  200 100 l 1
@@ -3420,8 +3310,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  100 465 106 479 117 488 c 2
  467 788 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "tu",
+    GlyphDescriptor::new("tu",
         r#"
 320 -50 m 0
  292 -50 270 -28 270 0 c 2
@@ -3438,8 +3327,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  730 0 l 2
  730 -28 708 -50 680 -50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "unpa",
+    GlyphDescriptor::new("unpa",
         r#"
 635 284 m 1
  592 278 546 275 500 275 c 0
@@ -3489,8 +3377,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  738 175 718 105 677 54 c 0
  635 1 573 -28 500 -28 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "uta",
+    GlyphDescriptor::new("uta",
         r#"
 575 115 m 0
  575 74 541 40 500 40 c 0
@@ -3508,8 +3395,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  870 437 707 261 500 261 c 0
  293 261 130 437 130 649 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "utala",
+    GlyphDescriptor::new("utala",
         r#"
 762 800 m 0
  790 800 812 776 812 750 c 0
@@ -3543,8 +3429,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  722 780 l 2
  732 793 747 800 762 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "walo",
+    GlyphDescriptor::new("walo",
         r#"
 649 368 m 2
  500 625 l 1
@@ -3578,8 +3463,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  75 462 l 2
  59 471 50 488 50 505 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "wan",
+    GlyphDescriptor::new("wan",
         r#"
 600 850 m 0
  630 850 650 825 650 800 c 2
@@ -3594,8 +3478,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  565 835 l 2
  574 844 587 850 600 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "waso",
+    GlyphDescriptor::new("waso",
         r#"
 378 405 m 0
  378 364 344 330 303 330 c 0
@@ -3623,8 +3506,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  381 773 l 2
  376 781 373 791 373 800 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "wawa",
+    GlyphDescriptor::new("wawa",
         r#"
 92 754 m 0
  95 754 98 755 100 755 c 0
@@ -3659,8 +3541,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  588 145 660 217 660 305 c 0
  660 393 588 465 500 465 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "weka",
+    GlyphDescriptor::new("weka",
         r#"
 115 785 m 0
  125 795 137 800 150 800 c 0
@@ -3707,8 +3588,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  895 75 900 63 900 50 c 0
  900 37 895 25 885 15 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "wile",
+    GlyphDescriptor::new("wile",
         r#"
 210 775 m 0
  238 775 260 751 260 725 c 0
@@ -3741,8 +3621,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  50 561 113 679 170 755 c 0
  180 768 195 775 210 775 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "namako",
+    GlyphDescriptor::new("namako",
         r#"
 298 697 m 0
  298 722 319 746 349 746 c 0
@@ -3785,8 +3664,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  767 326 749 208 661 123 c 0
  574 39 432 0 213 0 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kin",
+    GlyphDescriptor::new("kin",
         r#"
 320 225 m 0
  320 254 345 275 370 275 c 0
@@ -3825,8 +3703,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  450 828 472 850 500 850 c 0
  528 850 550 828 550 800 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "oko",
+    GlyphDescriptor::new("oko",
         r#"
 754 495 m 1
  715 483 690 446 690 400 c 0
@@ -3860,8 +3737,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  406 527 522 625 642 826 c 0
  651 842 668 850 685 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kipisi",
+    GlyphDescriptor::new("kipisi",
         r#"
 800 200 m 0
  800 145 755 100 700 100 c 0
@@ -3883,8 +3759,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  715 685 l 2
  725 695 738 700 750 700 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "leko",
+    GlyphDescriptor::new("leko",
         r#"
 400 500 m 1
  400 300 l 1
@@ -3915,8 +3790,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  122 0 100 22 100 50 c 2
  100 750 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "monsuta",
+    GlyphDescriptor::new("monsuta",
         r#"
 950 352 m 0
  950 327 930 302 900 302 c 0
@@ -3958,8 +3832,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  946 371 l 2
  948 365 950 358 950 352 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "tonsi",
+    GlyphDescriptor::new("tonsi",
         r#"
 500 310 m 0
  610 310 700 400 700 510 c 0
@@ -3993,8 +3866,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  75 698 l 2
  59 707 50 724 50 741 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jasima",
+    GlyphDescriptor::new("jasima",
         r#"
 100 453 m 0
  70 453 49 480 49 504 c 0
@@ -4050,8 +3922,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  166 556 159 530 149 492 c 0
  143 469 122 453 100 453 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kijetesantakalu",
+    GlyphDescriptor::new("kijetesantakalu",
         r#"
 157 251 m 1
  137 234 120 202 120 153 c 0
@@ -4123,8 +3994,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  576 170 598 192 626 192 c 0
  654 192 676 170 676 142 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "soko",
+    GlyphDescriptor::new("soko",
         r#"
 937 430 m 0
  938 427 938 423 938 420 c 0
@@ -4154,8 +4024,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  753 678 587 700 500 700 c 0
  281 700 207 556 178 470 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "meso",
+    GlyphDescriptor::new("meso",
         r#"
 575 400 m 0
  575 359 541 325 500 325 c 0
@@ -4177,8 +4046,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  150 800 l 2
  150 828 172 850 200 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "epiku",
+    GlyphDescriptor::new("epiku",
         r#"
 500 826 m 0
  528 826 550 804 550 776 c 2
@@ -4215,8 +4083,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  228 380 250 358 250 330 c 0
  250 192 362 80 500 80 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kokosila",
+    GlyphDescriptor::new("kokosila",
         r#"
 750 783 m 0
  779 783 800 758 800 733 c 0
@@ -4271,8 +4138,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  450 800 l 2
  450 828 472 850 500 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "lanpan",
+    GlyphDescriptor::new("lanpan",
         r#"
 645 50 m 4
  604 50 570 84 570 125 c 4
@@ -4315,8 +4181,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  860 94 852 54 836 12 c 4
  828 -8 810 -20 790 -20 c 4"#,
     ),
-    GlyphDescriptor::new(
-        "n",
+    GlyphDescriptor::new("n",
         r#"
 500 850 m 0
  528 850 550 828 550 800 c 2
@@ -4339,8 +4204,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  600 150 l 2
  600 205 555 250 500 250 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "misikeke",
+    GlyphDescriptor::new("misikeke",
         r#"
 350 350 m 1
  350 200 l 2
@@ -4362,8 +4226,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
  250 600 l 2
  250 738 362 850 500 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "ku",
+    GlyphDescriptor::new("ku",
         r#"
 435 100 m 1
  310 564 l 2
@@ -4400,8 +4263,7 @@ pub const BASE_CORE: [GlyphDescriptor; 137] = [
 ];
 
 pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
-    GlyphDescriptor::new(
-        "pake",
+    GlyphDescriptor::new("pake",
         r#"
 150 800 m 2
  850 800 l 2
@@ -4416,8 +4278,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  122 700 100 722 100 750 c 0
  100 778 122 800 150 800 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "apeja",
+    GlyphDescriptor::new("apeja",
         r#"
 170 190 m 0
  144 190 120 211 120 240 c 0
@@ -4463,8 +4324,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  547 20 584 57 584 104 c 0
  584 151 547 189 500 189 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "majuna",
+    GlyphDescriptor::new("majuna",
         r#"
 650 300 m 0
  624 300 600 324 600 350 c 0
@@ -4506,8 +4366,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  700 150 l 2
  672 150 650 172 650 200 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "powe",
+    GlyphDescriptor::new("powe",
         r#"
 50 200 m 0
  50 228 72 250 100 250 c 2
@@ -4538,8 +4397,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  635 435 l 2
  645 425 650 412 650 400 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "linluwi",
+    GlyphDescriptor::new("linluwi",
         r#"
 303 164 m 0
  303 205 269 239 228 239 c 0
@@ -4581,8 +4439,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  688 -11 618 48 601 127 c 1
  399 127 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "kiki",
+    GlyphDescriptor::new("kiki",
         r#"
 457 250 m 1
  543 250 l 1
@@ -4613,8 +4470,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  940 21 916 0 890 0 c 2
  110 0 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "su",
+    GlyphDescriptor::new("su",
         r#"
 250 406 m 1
  250 100 l 1
@@ -4645,8 +4501,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  150 750 l 2
  150 778 172 800 200 800 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "isipin",
+    GlyphDescriptor::new("isipin",
         r#"
 495 830 m 2
  495 730 l 2
@@ -4699,8 +4554,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  736 797 745 780 745 763 c 0
  745 755 743 746 738 738 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "kamalawala",
+    GlyphDescriptor::new("kamalawala",
         r#"
 401 820 m 2
  406 846 428 860 450 860 c 0
@@ -4762,8 +4616,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  641 484 l 1
  747 496 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "kapesi",
+    GlyphDescriptor::new("kapesi",
         r#"
 603 350 m 1
  807 27 l 2
@@ -4798,8 +4651,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  674 50 l 1
  500 326 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "melome",
+    GlyphDescriptor::new("melome",
         r#"
 500 770 m 0
  307 770 150 613 150 420 c 2
@@ -4842,8 +4694,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  650 558 628 580 600 580 c 0
  554 580 553 505 500 505 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "mijomi",
+    GlyphDescriptor::new("mijomi",
         r#"
 750 400 m 0
  750 365 736 303 633 200 c 1
@@ -4884,8 +4735,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  650 728 628 750 600 750 c 0
  554 750 553 675 500 675 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "misa",
+    GlyphDescriptor::new("misa",
         r#"
 594 319 m 0
  561 319 534 346 534 379 c 0
@@ -4930,8 +4780,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  552 220 572 222 593 225 c 0
  807 255 866 364 870 388 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "nimisin",
+    GlyphDescriptor::new("nimisin",
         r#"
 370 150 m 2
  304 150 250 204 250 270 c 2
@@ -4973,8 +4822,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  80 250 l 2
  52 250 30 272 30 300 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "nja",
+    GlyphDescriptor::new("nja",
         r#"
 369 232 m 0
  375 204 391 172 410 172 c 0
@@ -5027,8 +4875,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  762 432 645 550 500 550 c 0
  355 550 238 432 238 287 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "oke",
+    GlyphDescriptor::new("oke",
         r#"
 932 738 m 0
  944 728 950 714 950 700 c 0
@@ -5046,8 +4893,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  872 744 886 750 900 750 c 0
  911 750 923 746 932 738 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "omekapo",
+    GlyphDescriptor::new("omekapo",
         r#"
 255 224 m 1
  200 152 160 83 144 53 c 2
@@ -5120,8 +4966,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  847 745 863 754 880 754 c 0
  888 754 897 752 905 747 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "puwa",
+    GlyphDescriptor::new("puwa",
         r#"
 758 50 m 2
  242 50 l 2
@@ -5157,8 +5002,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  848 150 880 224 880 277 c 0
  880 282 880 287 879 292 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "san",
+    GlyphDescriptor::new("san",
         r#"
 90 800 m 2
  90 830 115 850 141 850 c 0
@@ -5200,8 +5044,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  412 -50 390 -28 390 0 c 2
  390 800 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "taki",
+    GlyphDescriptor::new("taki",
         r#"
 500 750 m 0
  307 750 150 593 150 400 c 2
@@ -5240,8 +5083,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  130 115 175 160 230 160 c 0
  285 160 330 115 330 60 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "te",
+    GlyphDescriptor::new("te",
         r#"
 500 100 m 0
  472 100 450 122 450 150 c 2
@@ -5254,8 +5096,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  550 150 l 2
  550 122 528 100 500 100 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "to",
+    GlyphDescriptor::new("to",
         r#"
 500 700 m 0
  528 700 550 678 550 650 c 2
@@ -5268,8 +5109,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  450 650 l 2
  450 678 472 700 500 700 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "unu",
+    GlyphDescriptor::new("unu",
         r#"
 455 840 m 0
  587 840 693 732 693 600 c 0
@@ -5299,8 +5139,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  356 60 l 1
  644 60 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "usawi",
+    GlyphDescriptor::new("usawi",
         r#"
 500 850 m 0
  528 850 550 828 550 800 c 2
@@ -5369,8 +5208,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  405 246 412 231 429 221 c 0
  434 218 438 218 442 217 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "wa",
+    GlyphDescriptor::new("wa",
         r#"
 402 -50 m 0
  284 -50 231 56 231 172 c 0
@@ -5405,8 +5243,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  450 800 l 2
  450 828 472 850 500 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "wuwojiti",
+    GlyphDescriptor::new("wuwojiti",
         r#"
 65 835 m 0
  75 845 87 850 100 850 c 0
@@ -5455,8 +5292,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
  779 400 l 1
  500 679 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "yupekosi",
+    GlyphDescriptor::new("yupekosi",
         r#"
 583 122 m 0
  583 114 587 93 634 93 c 0
@@ -5526,8 +5362,7 @@ pub const BASE_UCSUR: [GlyphDescriptor; 27] = [
 ];
 
 pub const BASE_EXT: [GlyphDescriptor; 19] = [
-    GlyphDescriptor::new( // TODO
-        "jami",
+    GlyphDescriptor::new("jami",
         r#"
 150 410 m 2
  150 438 172 460 200 460 c 2
@@ -5574,8 +5409,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  640 787 l 2
  649 801 665 810 682 810 c 0"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "jonke",
+    GlyphDescriptor::new("jonke",
         r#"
 297 842 m 0
  305 847 315 850 324 850 c 0
@@ -5658,8 +5492,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  367 606 365 597 361 589 c 2
  291 465 l 2"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "konwe",
+    GlyphDescriptor::new("konwe",
         r#"
 874 575 m 2
  902 575 924 553 924 525 c 2
@@ -5693,8 +5526,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  674 475 l 1
  674 275 l 2"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "kulijo",
+    GlyphDescriptor::new("kulijo",
         r#"
 550 830 m 2
  550 730 l 2
@@ -5759,8 +5591,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  137 210 115 232 115 260 c 0
  115 288 137 310 165 310 c 2"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "mulapisu",
+    GlyphDescriptor::new("mulapisu",
         r#"
 542 -26 m 2
  532 -42 516 -50 499 -50 c 0
@@ -5809,8 +5640,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  324 620 336 609 350 609 c 0
  364 609 374 620 374 634 c 0"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "ojuta",
+    GlyphDescriptor::new("ojuta",
         r#"
 210 700 m 2
  210 728 232 750 260 750 c 2
@@ -5834,8 +5664,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  185 134 219 100 260 100 c 0
  301 100 335 134 335 175 c 0"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "owe",
+    GlyphDescriptor::new("owe",
         r#"
 750 745 m 0
  779 745 800 720 800 695 c 0
@@ -5882,8 +5711,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  400 315 445 360 500 360 c 0
  555 360 600 315 600 260 c 0"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "pakola",
+    GlyphDescriptor::new("pakola",
         r#"
 500 850 m 0
  528 850 550 828 550 800 c 2
@@ -5940,8 +5768,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  660 450 l 1
  399 450 l 1"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "penpo",
+    GlyphDescriptor::new("penpo",
         r#"
 500 550 m 0
  417 550 350 483 350 400 c 0
@@ -6037,8 +5864,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  450 820 l 2
  450 848 472 870 500 870 c 0"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "pika",
+    GlyphDescriptor::new("pika",
         r#"
 580 840 m 0
  593 830 600 815 600 800 c 0
@@ -6060,8 +5886,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  520 843 535 850 550 850 c 0
  560 850 571 847 580 840 c 0"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "po",
+    GlyphDescriptor::new("po",
         r#"
 615 835 m 2
  625 845 637 850 649 850 c 0
@@ -6084,8 +5909,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  271 350 l 1
  600 350 l 1"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "soto",
+    GlyphDescriptor::new("soto",
         r#"
 700 0 m 2
  400 0 l 2
@@ -6107,8 +5931,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  184 325 150 359 150 400 c 0
  150 441 184 475 225 475 c 0"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "teje",
+    GlyphDescriptor::new("teje",
         r#"
 300 0 m 2
  272 0 250 22 250 50 c 2
@@ -6130,8 +5953,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  734 325 700 359 700 400 c 0
  700 441 734 475 775 475 c 0"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "sutopatikuna",
+    GlyphDescriptor::new("sutopatikuna",
         r#"
 300 400 m 0
  300 359 266 325 225 325 c 0
@@ -6167,8 +5989,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  850 244 771 250 751 250 c 2
  750 250 l 2"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "wasoweli",
+    GlyphDescriptor::new("wasoweli",
         r#"
 430 250 m 0
  458 250 480 228 480 200 c 2
@@ -6220,8 +6041,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  150 778 172 800 200 800 c 2
  594 800 l 2"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "wekama",
+    GlyphDescriptor::new("wekama",
         r#"
 115 785 m 0
  125 795 137 800 150 800 c 0
@@ -6265,8 +6085,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  244 146 253 144 261 139 c 0
  291 120 322 107 359 102 c 1"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "Pingo",
+    GlyphDescriptor::new("Pingo",
         r#"
 825 440 m 4
  825 547 686 615 400 615 c 4
@@ -6326,8 +6145,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  643 565 775 535 775 440 c 4
  775 345 643 315 400 315 c 4"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "eliki",
+    GlyphDescriptor::new("eliki",
         r#"
 780 400 m 5
  763 437 600 468 600 575 c 4
@@ -6371,8 +6189,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
  459 325 425 359 425 400 c 4
  425 441 459 475 500 475 c 4"#,
     ),
-    GlyphDescriptor::new( // TODO
-        "peto",
+    GlyphDescriptor::new("peto",
         r#"
 500 655 m 1
  475 612 350 396 350 250 c 0
@@ -6391,8 +6208,7 @@ pub const BASE_EXT: [GlyphDescriptor; 19] = [
 ];
 
 pub const BASE_ALT: [GlyphDescriptor; 66] = [
-    GlyphDescriptor::new(
-        "niTok_arrowW",
+    GlyphDescriptor::new("niTok_arrowW",
         r#"
 350 700 m 0
  377 700 400 677 400 650 c 0
@@ -6412,8 +6228,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  315 685 l 2
  325 695 337 700 350 700 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "niTok_arrowN",
+    GlyphDescriptor::new("niTok_arrowN",
         r#"
 800 550 m 0
  800 523 777 500 750 500 c 0
@@ -6433,8 +6248,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  785 585 l 2
  795 575 800 563 800 550 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "niTok_arrowE",
+    GlyphDescriptor::new("niTok_arrowE",
         r#"
 650 100 m 0
  623 100 600 123 600 150 c 0
@@ -6454,8 +6268,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  685 115 l 2
  675 105 663 100 650 100 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "niTok_arrowS",
+    GlyphDescriptor::new("niTok_arrowS",
         r#"
 200 250 m 0
  200 276 224 300 250 300 c 0
@@ -6475,8 +6288,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  215 215 l 2
  205 225 200 238 200 250 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "niTok_arrowNW",
+    GlyphDescriptor::new("niTok_arrowNW",
         r#"
 833 117 m 0
  833 90 810 67 783 67 c 0
@@ -6494,8 +6306,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  818 153 l 2
  828 143 833 130 833 117 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "niTok_arrowNE",
+    GlyphDescriptor::new("niTok_arrowNE",
         r#"
 217 67 m 0
  190 67 167 90 167 117 c 0
@@ -6513,8 +6324,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  253 82 l 2
  243 72 230 67 217 67 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "niTok_arrowSE",
+    GlyphDescriptor::new("niTok_arrowSE",
         r#"
 167 683 m 0
  167 710 190 733 217 733 c 0
@@ -6532,8 +6342,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  182 647 l 2
  172 657 167 670 167 683 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "niTok_arrowSW",
+    GlyphDescriptor::new("niTok_arrowSW",
         r#"
 783 733 m 0
  810 733 833 710 833 683 c 0
@@ -6551,8 +6360,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  747 718 l 2
  757 728 770 733 783 733 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jakiTok_VAR02",
+    GlyphDescriptor::new("jakiTok_VAR02",
         r#"
 825 817 m 0
  851 817 875 795 875 767 c 0
@@ -6662,8 +6470,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  820 706 l 1
  819 707 l 0"#,
     ),
-    GlyphDescriptor::new(
-        "jakiTok_VAR03",
+    GlyphDescriptor::new("jakiTok_VAR03",
         r#"
 366 536 m 0
  366 511 346 486 316 486 c 0
@@ -6733,8 +6540,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  399 203 369 222 331 243 c 0
  287 268 249 296 218 326 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "jakiTok_VAR04",
+    GlyphDescriptor::new("jakiTok_VAR04",
         r#"
 656 535 m 1
  538 517 394 487 268 487 c 0
@@ -6819,8 +6625,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  188 597 188 597 188 598 c 1
  188 597 188 597 188 597 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jakiTok_VAR05",
+    GlyphDescriptor::new("jakiTok_VAR05",
         r#"
 661 53 m 0
  677 53 692 52 704 52 c 0
@@ -6899,8 +6704,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  472 39 478 40 483 42 c 0
  490 45 505 58 505 101 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jakiTok_VAR06",
+    GlyphDescriptor::new("jakiTok_VAR06",
         r#"
 178 153 m 1
  178 152 l 1
@@ -6981,8 +6785,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  702 50 729 52 750 55 c 1
  707 89 643 96 571 96 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jakiTok_VAR07",
+    GlyphDescriptor::new("jakiTok_VAR07",
         r#"
 518 326 m 0
  518 356 543 376 568 376 c 0
@@ -7049,8 +6852,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  76 140 75 204 75 249 c 0
  75 252 75 255 75 257 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "jakiTok_VAR08",
+    GlyphDescriptor::new("jakiTok_VAR08",
         r#"
 523 560 m 1
  506 532 492 505 492 477 c 0
@@ -7109,8 +6911,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  283 -62 76 42 76 245 c 0
  76 360 143 471 199 539 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "jakiTok_VAR09",
+    GlyphDescriptor::new("jakiTok_VAR09",
         r#"
 152 760 m 2
  152 787 173 810 202 810 c 0
@@ -7189,8 +6990,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  202 335 l 1
  201 335 l 0"#,
     ),
-    GlyphDescriptor::new(
-        "koTok_VAR02",
+    GlyphDescriptor::new("koTok_VAR02",
         r#"
 333 711 m 0
  279 711 233 695 233 638 c 0
@@ -7245,8 +7045,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  179 491 153 523 141 575 c 0
  136 597 133 618 133 638 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "koTok_VAR03",
+    GlyphDescriptor::new("koTok_VAR03",
         r#"
 91 582 m 0
  91 709 159 791 284 791 c 0
@@ -7303,8 +7102,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  163 168 164 160 166 152 c 0
  173 129 189 104 217 81 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "koTok_VAR04",
+    GlyphDescriptor::new("koTok_VAR04",
         r#"
 483 808 m 0
  530 835 583 850 636 850 c 0
@@ -7357,8 +7155,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  487 623 475 572 416 544 c 0
  391 532 368 528 347 528 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "koTok_VAR05",
+    GlyphDescriptor::new("koTok_VAR05",
         r#"
 420 732 m 0
  377 710 317 667 273 638 c 0
@@ -7411,8 +7208,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  644 659 669 643 687 637 c 0
  697 634 709 633 722 633 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "koTok_VAR06",
+    GlyphDescriptor::new("koTok_VAR06",
         r#"
 554 750 m 0
  499 750 484 737 454 718 c 0
@@ -7453,8 +7249,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  137 672 196 724 282 747 c 0
  336 761 361 778 389 796 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "koTok_VAR07",
+    GlyphDescriptor::new("koTok_VAR07",
         r#"
 373 812 m 0
  439 812 486 786 553 786 c 0
@@ -7503,8 +7298,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  733 687 701 691 668 691 c 0
  633 691 596 686 553 686 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "koTok_VAR08",
+    GlyphDescriptor::new("koTok_VAR08",
         r#"
 632 139 m 0
  688 139 735 120 790 120 c 0
@@ -7559,8 +7353,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  950 201 941 161 927 118 c 0
  907 58 863 19 788 19 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "koTok_VAR09",
+    GlyphDescriptor::new("koTok_VAR09",
         r#"
 777 479 m 0
  777 534 817 578 817 629 c 0
@@ -7627,8 +7420,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  582 -37 532 -21 499 -4 c 0
  445 23 428 59 405 87 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "aTok_VAR01",
+    GlyphDescriptor::new("aTok_VAR01",
         r#"
 634 773 m 2
  549 433 l 2
@@ -7657,8 +7449,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  445 250 400 205 400 150 c 0
  400 95 445 50 500 50 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "aTok_VAR02",
+    GlyphDescriptor::new("aTok_VAR02",
         r#"
 600 150 m 0
  600 205 555 250 500 250 c 0
@@ -7694,8 +7485,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  629 797 l 2
  635 820 654 835 676 835 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "aTok_VAR03",
+    GlyphDescriptor::new("aTok_VAR03",
         r#"
 735 824 m 0
  765 824 786 799 786 774 c 0
@@ -7738,8 +7528,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  450 800 l 2
  450 828 472 850 500 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "aTok_VAR04",
+    GlyphDescriptor::new("aTok_VAR04",
         r#"
 272 625 m 0
  230 625 210 675 210 714 c 0
@@ -7780,8 +7569,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  445 210 400 165 400 110 c 0
  400 55 445 10 500 10 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "aTok_VAR05",
+    GlyphDescriptor::new("aTok_VAR05",
         r#"
 600 110 m 0
  600 165 555 210 500 210 c 0
@@ -7824,8 +7612,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  320 694 322 684 322 675 c 0
  322 650 301 625 272 625 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "akesiTok_VAR02",
+    GlyphDescriptor::new("akesiTok_VAR02",
         r#"
 750 795 m 0
  750 754 716 720 675 720 c 0
@@ -7901,8 +7688,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  366 870 400 836 400 795 c 0
  400 754 366 720 325 720 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kalaTok_VAR02",
+    GlyphDescriptor::new("kalaTok_VAR02",
         r#"
 616 575 m 1
  509 571 406 494 320 400 c 1
@@ -7955,8 +7741,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  540 433 567 460 600 460 c 0
  633 460 660 433 660 400 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kamaTok_VAR02",
+    GlyphDescriptor::new("kamaTok_VAR02",
         r#"
 149 100 m 0
  171 100 212 73 282 73 c 0
@@ -7979,8 +7764,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  110 11 100 30 100 48 c 0
  100 74 120 100 149 100 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "meliTok_VAR02",
+    GlyphDescriptor::new("meliTok_VAR02",
         r#"
 500 750 m 0
  417 750 350 683 350 600 c 0
@@ -8007,8 +7791,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  250 738 362 850 500 850 c 0
  638 850 750 738 750 600 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "mijeTok_VAR02",
+    GlyphDescriptor::new("mijeTok_VAR02",
         r#"
 208 259 m 0
  208 176 275 109 358 109 c 0
@@ -8033,8 +7816,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  508 676 530 698 558 698 c 2
  747 698 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "mijeTok_VAR03",
+    GlyphDescriptor::new("mijeTok_VAR03",
         r#"
 350 425 m 1
  650 425 l 1
@@ -8061,8 +7843,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  250 803 272 825 300 825 c 2
  700 825 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "muTok_VAR02",
+    GlyphDescriptor::new("muTok_VAR02",
         r#"
 243 150 m 0
  243 121 218 100 193 100 c 0
@@ -8090,8 +7871,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  260 450 l 2
  288 450 310 428 310 400 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "moliTok_VAR02",
+    GlyphDescriptor::new("moliTok_VAR02",
         r#"
 500 194 m 0
  337 194 169 137 166 137 c 0
@@ -8155,8 +7935,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  230 590 225 602 225 615 c 0
  225 628 230 640 240 650 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "monsiTok_VAR02",
+    GlyphDescriptor::new("monsiTok_VAR02",
         r#"
 800 100 m 2
  828 100 850 78 850 50 c 0
@@ -8186,8 +7965,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  550 100 l 1
  800 100 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "muteTok_VAR02",
+    GlyphDescriptor::new("muteTok_VAR02",
         r#"
 340 -25 m 0
  310 -25 290 -1 290 25 c 2
@@ -8274,8 +8052,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  528 588 l 2
  523 596 520 606 520 615 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "olinTok_VAR02",
+    GlyphDescriptor::new("olinTok_VAR02",
         r#"
 357 450 m 0
  306 450 264 408 264 357 c 0
@@ -8333,8 +8110,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  450 800 l 2
  450 828 472 850 500 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "panaTok_VAR02",
+    GlyphDescriptor::new("panaTok_VAR02",
         r#"
 750 783 m 0
  779 783 800 758 800 733 c 0
@@ -8362,8 +8138,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  450 800 l 2
  450 828 472 850 500 850 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "pokaTok_VAR02",
+    GlyphDescriptor::new("pokaTok_VAR02",
         r#"
 125 600 m 0
  153 600 175 578 175 550 c 2
@@ -8386,8 +8161,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  825 550 l 2
  825 578 847 600 875 600 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "semeTok_VAR02",
+    GlyphDescriptor::new("semeTok_VAR02",
         r#"
 500 250 m 0
  443 250 400 203 400 150 c 0
@@ -8415,8 +8189,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  685 546 756 596 756 650 c 0
  756 726 638 760 500 760 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "sewiTok_VAR02",
+    GlyphDescriptor::new("sewiTok_VAR02",
         r#"
 575 600 m 0
  575 559 541 525 500 525 c 0
@@ -8437,8 +8210,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  200 125 l 2
  200 97 178 75 150 75 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "sinpinTok_VAR02",
+    GlyphDescriptor::new("sinpinTok_VAR02",
         r#"
 200 50 m 0
  200 78 222 100 250 100 c 2
@@ -8464,8 +8236,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  334 425 300 459 300 500 c 0
  300 541 334 575 375 575 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "tawaTok_VAR02",
+    GlyphDescriptor::new("tawaTok_VAR02",
         r#"
 351 85 m 4
  300 85 96 205 96 304 c 4
@@ -8487,8 +8258,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  390 174 400 155 400 137 c 4
  400 111 380 85 351 85 c 4"#,
     ),
-    GlyphDescriptor::new(
-        "tenpoTok_VAR02",
+    GlyphDescriptor::new("tenpoTok_VAR02",
         r#"
 500 312 m 1
  307 54 l 1
@@ -8514,8 +8284,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  150 828 176 850 203 850 c 2
  797 850 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "utaTok_VAR02",
+    GlyphDescriptor::new("utaTok_VAR02",
         r#"
 234 519 m 1
  256 382 369 281 500 281 c 0
@@ -8528,8 +8297,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  870 357 707 181 500 181 c 0
  293 181 130 357 130 569 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "wileTok_VAR02",
+    GlyphDescriptor::new("wileTok_VAR02",
         r#"
 300 100 m 0
  340 100 375 118 404 144 c 0
@@ -8562,8 +8330,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  950 112 838 0 700 0 c 0
  610 0 545 49 500 99 c 1"#,
     ),
-    GlyphDescriptor::new(
-        "namakoTok_VAR02",
+    GlyphDescriptor::new("namakoTok_VAR02",
         r#"
 50 400 m 0
  50 428 72 450 100 450 c 2
@@ -8594,8 +8361,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  650 350 l 2
  622 350 600 372 600 400 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "monsutaTok_VAR02",
+    GlyphDescriptor::new("monsutaTok_VAR02",
         r#"
 791 362 m 2
  801 374 816 380 830 380 c 0
@@ -8643,8 +8409,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  800 778 822 800 850 800 c 0
  878 800 900 778 900 750 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "sokoTok_VAR02",
+    GlyphDescriptor::new("sokoTok_VAR02",
         r#"
 823 470 m 1
  776 609 677 700 500 700 c 0
@@ -8666,8 +8431,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  863 638 913 544 937 430 c 0
  938 427 938 423 938 420 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "sokoTok_VAR03",
+    GlyphDescriptor::new("sokoTok_VAR03",
         r#"
 823 470 m 1
  794 556 719 700 500 700 c 0
@@ -8693,8 +8457,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  938 427 938 423 938 420 c 0
  938 393 916 370 888 370 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "lanpanTok_VAR02",
+    GlyphDescriptor::new("lanpanTok_VAR02",
         r#"
 259 36 m 0
  229 36 209 62 209 88 c 0
@@ -8743,8 +8506,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  892 612 l 2
  897 604 900 595 900 586 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "nTok_VAR02",
+    GlyphDescriptor::new("nTok_VAR02",
         r#"
 600 0 m 6
  600 150 l 6
@@ -8769,8 +8531,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  550 422 527 400 500 400 c 4
  473 400 450 422 450 449 c 6"#,
     ),
-    GlyphDescriptor::new(
-        "misikekeTok_VAR02",
+    GlyphDescriptor::new("misikekeTok_VAR02",
         r#"
 766 408 m 1
  589 408 411 408 234 408 c 1
@@ -8801,8 +8562,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  554 701 l 2
  562 719 582 730 601 730 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "linluwiTok_VAR02",
+    GlyphDescriptor::new("linluwiTok_VAR02",
         r#"
 250 318 m 1
  280 330 318 340 358 340 c 0
@@ -8856,8 +8616,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  373 547 400 520 400 487 c 0
  400 454 373 427 340 427 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "kikiTok_VAR01",
+    GlyphDescriptor::new("kikiTok_VAR01",
         r#"
 609 855 m 6
  619 869 634 875 649 875 c 0
@@ -8920,8 +8679,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  667 539 646 556 642 580 c 6
  620 703 l 5"#,
     ),
-    GlyphDescriptor::new(
-        "kikiTok_VAR02",
+    GlyphDescriptor::new("kikiTok_VAR02",
         r#"
 124 597 m 4
  281 597 326 630 326 757 c 0
@@ -8961,8 +8719,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  699 366 683 418 683 471 c 0
  683 520 697 568 714 614 c 5"#,
     ),
-    GlyphDescriptor::new(
-        "kikiTok_VAR03",
+    GlyphDescriptor::new("kikiTok_VAR03",
         r#"
 110 -0 m 0
  82 0 60 24 60 50 c 0
@@ -8984,8 +8741,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  562 184 624 180 682 170 c 5
  641 221 557 333 500 485 c 5"#,
     ),
-    GlyphDescriptor::new(
-        "kikiTok_VAR04",
+    GlyphDescriptor::new("kikiTok_VAR04",
         r#"
 457 250 m 1
  543 250 l 1
@@ -9016,8 +8772,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  940 21 916 0 890 0 c 2
  110 0 l 2"#,
     ),
-    GlyphDescriptor::new(
-        "suTok_VAR02",
+    GlyphDescriptor::new("suTok_VAR02",
         r#"
 250 510 m 1
  250 100 l 1
@@ -9065,8 +8820,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  548 462 570 440 570 412 c 0
  570 384 548 362 520 362 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "suTok_VAR256",
+    GlyphDescriptor::new("suTok_VAR256",
         r#"
 550 628 m 2
  550 578 l 2
@@ -9119,8 +8873,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  539 271 461 355 250 406 c 1
  250 100 l 1"#,
     ),
-    GlyphDescriptor::new(
-        "kapesiTok_VAR02",
+    GlyphDescriptor::new("kapesiTok_VAR02",
         r#"
 450 539 m 1
  341 350 l 1
@@ -9151,8 +8904,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  465 765 482 775 500 775 c 0
  518 775 534 765 543 750 c 2"#,
     ),
-    GlyphDescriptor::new(
-        "omekapoTok_VAR02",
+    GlyphDescriptor::new("omekapoTok_VAR02",
         r#"
 255 224 m 1
  200 152 160 83 144 53 c 2
@@ -9212,8 +8964,7 @@ pub const BASE_ALT: [GlyphDescriptor; 66] = [
  847 745 863 754 880 754 c 0
  888 754 897 752 905 747 c 0"#,
     ),
-    GlyphDescriptor::new(
-        "niTok_VAR09",
+    GlyphDescriptor::new("niTok_VAR09",
         r#"
 265 85 m 2
  465 285 l 2
